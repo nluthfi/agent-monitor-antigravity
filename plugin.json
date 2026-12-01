@@ -1,0 +1,12 @@
+{
+  "name": "agent-monitor",
+  "displayName": "Agent Monitor",
+  "description": "Live telemetry monitor for Antigravity sessions: context memory, task progress, files & artifacts, and subagent activity.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Agent Monitor for the current session",
+    "Show my current context memory usage and cache hit rate",
+    "Check active subagents and tracked files in Agent Monitor"
+  ]
+}
